@@ -29811,28 +29811,6 @@ entity
 }
 entity
 {
-    "id" "447"
-    "classname" "spotlight"
-    "color" "255 255 255"
-    "intensity" "0.6"
-    "position" "-329 443 -96"
-    "range" "600"
-    "fov" "140"
-    "angles" "450 90 270"
-    "scattering" "1.0"
-    "spawnflags" "0"
-    "origin" "-329.00000000 -96.00000000 443.00000000"
-    editor
-    {
-        "color" "255 0 255"
-        "visgroupid" "3"
-        "visgroupshown" "1"
-        "visgroupautoshown" "1"
-        "parentid" "1"
-    }
-}
-entity
-{
     "id" "448"
     "classname" "mesh"
     "angles" "360 0 360"
@@ -29849,28 +29827,6 @@ entity
     {
         "color" "255 0 255"
         "visgroupid" "2"
-        "visgroupshown" "1"
-        "visgroupautoshown" "1"
-        "parentid" "1"
-    }
-}
-entity
-{
-    "id" "449"
-    "classname" "spotlight"
-    "color" "255 255 255"
-    "intensity" "0.6"
-    "position" "-329 443 640"
-    "range" "600"
-    "fov" "140"
-    "angles" "450 90 270"
-    "scattering" "1.0"
-    "spawnflags" "0"
-    "origin" "-329.00000000 640.00000000 443.00000000"
-    editor
-    {
-        "color" "255 0 255"
-        "visgroupid" "3"
         "visgroupshown" "1"
         "visgroupautoshown" "1"
         "parentid" "1"
@@ -31027,6 +30983,7 @@ entity
     "hasCollision" "No"
     "meshFX" "0"
     "textureOverwrite" ""
+    "color" "0 0 0"
     "spawnflags" "0"
     "origin" "-329.00000000 -96.00000000 448.00000000"
     editor
@@ -31049,6 +31006,7 @@ entity
     "hasCollision" "No"
     "meshFX" "0"
     "textureOverwrite" ""
+    "color" "0 0 0"
     "spawnflags" "0"
     "origin" "-329.00000000 640.00000000 448.00000000"
     editor
@@ -31263,8 +31221,8 @@ cameras
     "activecamera" "0"
     camera
     {
-        "position" "[-585.19070000 80.72139000 410.74850000]"
-        "look" "[-498.84550000 109.44740000 380.16200000]"
+        "position" "[-670.26450000 438.90980000 247.42280000]"
+        "look" "[-576.36150000 423.17730000 259.70860000]"
     }
 }
 cordon
