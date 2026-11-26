@@ -80341,14 +80341,14 @@ entity
     "classname" "mesh"
     "angles" "360 0 360"
     "file" "lamp_c"
-    "position" "-384 -96 960"
+    "position" "-456 -96 731"
     "scale" "1 1 1"
     "hasCollision" "No"
     "meshFX" "0"
     "textureOverwrite" ""
     "color" "0 0 0"
     "spawnflags" "0"
-    "origin" "-384.00000000 960.00000000 -96.00000000"
+    "origin" "-456.00000000 731.00000000 -96.00000000"
     editor
     {
         "color" "255 0 255"
@@ -81769,13 +81769,102 @@ entity
         "parentid" "1"
     }
 }
+entity
+{
+    "id" "2582"
+    "classname" "spotlight"
+    "color" "255 50 50"
+    "intensity" "0.8"
+    "position" "-384 -37 959"
+    "range" "800"
+    "fov" "110"
+    "angles" "450 180 270"
+    "spawnflags" "0"
+    "origin" "-384.00000000 959.00000000 -37.00000000"
+    editor
+    {
+        "color" "255 0 255"
+        "visgroupid" "2"
+        "visgroupshown" "1"
+        "visgroupautoshown" "1"
+        "parentid" "1"
+    }
+}
+entity
+{
+    "id" "2583"
+    "classname" "mesh"
+    "position" "-384 -32 959"
+    "file" "lamp_g"
+    "angles" "360 180 360"
+    "scale" "1.0 1.0 1.0"
+    "hasCollision" "No"
+    "meshFX" "0"
+    "textureOverwrite" ""
+    "color" "70 0 0"
+    "spawnflags" "0"
+    "origin" "-384.00000000 959.00000000 -32.00000000"
+    editor
+    {
+        "color" "255 0 255"
+        "visgroupid" "2"
+        "visgroupid" "4"
+        "visgroupshown" "1"
+        "visgroupautoshown" "1"
+        "parentid" "1"
+    }
+}
+entity
+{
+    "id" "2584"
+    "classname" "spotlight"
+    "color" "255 50 50"
+    "intensity" "0.7"
+    "position" "-1244 -37 8"
+    "range" "700"
+    "fov" "140"
+    "angles" "450 90 270"
+    "spawnflags" "0"
+    "origin" "-1244.00000000 8.00000000 -37.00000000"
+    editor
+    {
+        "color" "255 0 255"
+        "visgroupid" "2"
+        "visgroupshown" "1"
+        "visgroupautoshown" "1"
+        "parentid" "1"
+    }
+}
+entity
+{
+    "id" "2585"
+    "classname" "mesh"
+    "position" "-1244.01171 -32.00255 8.00001"
+    "file" "lamp_g"
+    "angles" "360 0 360"
+    "scale" "1.0 1.0 1.0"
+    "hasCollision" "No"
+    "meshFX" "0"
+    "textureOverwrite" ""
+    "color" "70 0 0"
+    "spawnflags" "0"
+    "origin" "-1244.01171000 8.00001000 -32.00255000"
+    editor
+    {
+        "color" "255 0 255"
+        "visgroupid" "3"
+        "visgroupshown" "1"
+        "visgroupautoshown" "1"
+        "parentid" "1"
+    }
+}
 cameras
 {
     "activecamera" "0"
     camera
     {
-        "position" "[3.69352900 -469.21410000 208.33760000]"
-        "look" "[96.18906000 -444.84210000 216.49240000]"
+        "position" "[-867.73570000 955.74210000 -343.78410000]"
+        "look" "[-943.95400000 897.61740000 -338.47270000]"
     }
 }
 cordon

@@ -27654,14 +27654,14 @@ entity
     "classname" "mesh"
     "angles" "360 0 360"
     "file" "lamp_c"
-    "position" "0 380.3763 -96"
+    "position" "200 380.3763 -96"
     "scale" "1 1 1"
     "hasCollision" "No"
     "meshFX" "0"
     "textureOverwrite" ""
     "color" "0 0 0"
     "spawnflags" "0"
-    "origin" "0.00000000 -96.00000000 380.37630000"
+    "origin" "200.00000000 -96.00000000 380.37630000"
     editor
     {
         "color" "255 0 255"
@@ -28540,6 +28540,73 @@ entity
         "parentid" "1"
     }
 }
+entity
+{
+    "id" "1013"
+    "classname" "mesh"
+    "angles" "360 0 360"
+    "file" "lamp_c"
+    "position" "-200 380.3763 -96"
+    "scale" "1 1 1"
+    "hasCollision" "No"
+    "meshFX" "0"
+    "textureOverwrite" ""
+    "color" "0 0 0"
+    "spawnflags" "0"
+    "origin" "-200.00000000 -96.00000000 380.37630000"
+    editor
+    {
+        "color" "255 0 255"
+        "visgroupid" "3"
+        "visgroupshown" "1"
+        "visgroupautoshown" "1"
+        "parentid" "1"
+    }
+}
+entity
+{
+    "id" "1014"
+    "classname" "spotlight"
+    "color" "255 50 50"
+    "intensity" "0.6"
+    "position" "-1 443 -101"
+    "range" "600"
+    "fov" "140"
+    "angles" "450 90 270"
+    "spawnflags" "0"
+    "origin" "-1.00000000 -101.00000000 443.00000000"
+    editor
+    {
+        "color" "255 0 255"
+        "visgroupid" "2"
+        "visgroupshown" "1"
+        "visgroupautoshown" "1"
+        "parentid" "1"
+    }
+}
+entity
+{
+    "id" "1015"
+    "classname" "mesh"
+    "position" "-1 448.00012 -101"
+    "file" "lamp_g"
+    "angles" "360 90 360"
+    "scale" "1.0 1.0 1.0"
+    "hasCollision" "No"
+    "meshFX" "0"
+    "textureOverwrite" ""
+    "color" "70 0 0"
+    "spawnflags" "0"
+    "origin" "-1.00000000 -101.00000000 448.00012000"
+    editor
+    {
+        "color" "255 0 255"
+        "visgroupid" "3"
+        "visgroupshown" "1"
+        "visgroupautoshown" "1"
+        "parentid" "1"
+    }
+}
 cameras
 {
     "activecamera" "1"
@@ -28550,8 +28617,8 @@ cameras
     }
     camera
     {
-        "position" "[76.77117000 -243.07920000 318.51270000]"
-        "look" "[858.28170000 -333.58570000 -804.04440000]"
+        "position" "[-180.96480000 -115.23990000 389.47410000]"
+        "look" "[1177.77000000 -290.96210000 434.69620000]"
     }
 }
 cordon
