@@ -1,0 +1,165 @@
+versioninfo
+{
+    "editorname" "CBRE-EX"
+    "editorversion" "1.0"
+    "editorbuild" "0"
+    "mapversion" "1"
+    "formatversion" "100"
+    "prefab" "0"
+}
+visgroups
+{
+    visgroup
+    {
+        "name" "solids"
+        "visgroupid" "1"
+        "color" "0 128 255"
+    }
+}
+viewsettings
+{
+    "bSnapToGrid" "1"
+    "bShowGrid" "1"
+    "bShow3DGrid" "0"
+    "nGridSpacing" "1"
+    "bIgnoreGrouping" "0"
+    "bHideFaceMask" "0"
+    "bHideToolTextures" "0"
+    "bHideEntitySprites" "0"
+    "bHideMapOrigin" "0"
+    "bTextureLock" "1"
+    "bTextureScalingLock" "0"
+}
+world
+{
+    "id" "1"
+    "classname" "worldspawn"
+    "mapversion" "1"
+    "wad" ""
+    "spawnflags" "0"
+}
+entity
+{
+    "id" "153"
+    "classname" "mesh"
+    "angles" "270 139.66245 270"
+    "file" "shelves_a"
+    "position" "441 92 218"
+    "scale" "1.3 1 1"
+    "hasCollision" "Yes"
+    "meshFX" "0"
+    "textureOverwrite" ""
+    "spawnflags" "0"
+    "origin" "441.00000000 218.00000000 92.00000000"
+    editor
+    {
+        "color" "255 0 255"
+        "visgroupid" "2"
+        "visgroupshown" "1"
+        "visgroupautoshown" "1"
+        "parentid" "1"
+    }
+}
+entity
+{
+    "id" "154"
+    "classname" "mesh"
+    "file" "camhead"
+    "angles" "360 0 450"
+    "scale" "2.0 2.0 2.0"
+    "hasCollision" "Yes"
+    "meshFX" "0"
+    "textureOverwrite" ""
+    "color" "255 255 255"
+    "position" "-145 10 -435"
+    "spawnflags" "0"
+    "origin" "-145.00000000 -435.00000000 10.00000000"
+    editor
+    {
+        "color" "255 0 255"
+        "visgroupshown" "1"
+        "visgroupautoshown" "1"
+        "parentid" "1"
+    }
+}
+entity
+{
+    "id" "155"
+    "classname" "mesh"
+    "file" "cambase"
+    "angles" "360 0 360"
+    "scale" "0.2 0.2 0.2"
+    "hasCollision" "Yes"
+    "meshFX" "0"
+    "textureOverwrite" ""
+    "color" "255 255 255"
+    "position" "-36 400 -372"
+    "spawnflags" "0"
+    "origin" "-36.00000000 -372.00000000 400.00000000"
+    editor
+    {
+        "color" "255 0 255"
+        "visgroupshown" "1"
+        "visgroupautoshown" "1"
+        "parentid" "1"
+    }
+}
+entity
+{
+    "id" "156"
+    "classname" "mesh"
+    "angles" "359.99999 90 450"
+    "file" "boxfile"
+    "position" "299 6 199"
+    "scale" "3 3 3"
+    "hasCollision" "No"
+    "meshFX" "0"
+    "textureOverwrite" ""
+    "spawnflags" "0"
+    "origin" "299.00000000 199.00000000 6.00000000"
+    editor
+    {
+        "color" "255 0 255"
+        "visgroupid" "2"
+        "visgroupshown" "1"
+        "visgroupautoshown" "1"
+        "parentid" "1"
+    }
+}
+entity
+{
+    "id" "157"
+    "classname" "mesh"
+    "angles" "360 170.43664 360"
+    "file" "sharpie"
+    "position" "252.99996 1 188"
+    "scale" "1 1 1"
+    "hasCollision" "No"
+    "meshFX" "0"
+    "textureOverwrite" ""
+    "spawnflags" "0"
+    "origin" "252.99996000 188.00000000 1.00000000"
+    editor
+    {
+        "color" "255 0 255"
+        "visgroupid" "2"
+        "visgroupshown" "1"
+        "visgroupautoshown" "1"
+        "parentid" "1"
+    }
+}
+cameras
+{
+    "activecamera" "0"
+    camera
+    {
+        "position" "[552.59760000 -242.48360000 242.00400000]"
+        "look" "[468.82590000 -208.69980000 209.49320000]"
+    }
+}
+cordon
+{
+    "mins" "(-1024.0000 -1024.0000 -1024.0000)"
+    "maxs" "(1024.0000 1024.0000 1024.0000)"
+    "active" "0"
+}
