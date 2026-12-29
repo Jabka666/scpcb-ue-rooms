@@ -58885,144 +58885,6 @@ world
     }
     solid
     {
-        "id" "521"
-        side
-        {
-            "id" "2919"
-            "plane" "(-796.00000000 -9.00005947 707.00000000) (788.00000000 -9.00005947 707.00000000) (788.00000000 -9.00005947 1.00000000)"
-            "material" "tooltextures/reflection_probe"
-            "uaxis" "[1.00000000 0.00000000 0.00000000 12.0000000000000000] 1"
-            "vaxis" "[0.00000000 0.00000000 -1.00000000 0.0000000000000000] 1"
-            "rotation" "0"
-            vertex
-            {
-                "count" "4"
-                "vertex0" "-796.00000000 -9.00005947 707.00000000"
-                "vertex1" "788.00000000 -9.00005947 707.00000000"
-                "vertex2" "788.00000000 -9.00005947 1.00000000"
-                "vertex3" "-796.00000000 -9.00005947 1.00000000"
-                "vertexuv0" "[-24.50000000 -22.09375000 0.00000000 0] 0"
-                "vertexuv1" "[25.00000000 -22.09375000 0.00000000 0] 0"
-                "vertexuv2" "[25.00000000 -0.03125000 0.00000000 0] 0"
-                "vertexuv3" "[-24.50000000 -0.03125000 0.00000000 0] 0"
-            }
-        }
-        side
-        {
-            "id" "2920"
-            "plane" "(788.00000000 864.00012355 707.00000000) (-796.00000000 864.00012355 707.00000000) (-796.00000000 864.00012355 1.00000000)"
-            "material" "tooltextures/reflection_probe"
-            "uaxis" "[-1.00000000 0.00000000 0.00000000 -12.0000000000000000] 1"
-            "vaxis" "[0.00000000 0.00000000 -1.00000000 0.0000000000000000] 1"
-            "rotation" "0"
-            vertex
-            {
-                "count" "4"
-                "vertex0" "788.00000000 864.00012355 707.00000000"
-                "vertex1" "-796.00000000 864.00012355 707.00000000"
-                "vertex2" "-796.00000000 864.00012355 1.00000000"
-                "vertex3" "788.00000000 864.00012355 1.00000000"
-                "vertexuv0" "[-25.00000000 -22.09375000 0.00000000 0] 0"
-                "vertexuv1" "[24.50000000 -22.09375000 0.00000000 0] 0"
-                "vertexuv2" "[24.50000000 -0.03125000 0.00000000 0] 0"
-                "vertexuv3" "[-25.00000000 -0.03125000 0.00000000 0] 0"
-            }
-        }
-        side
-        {
-            "id" "2921"
-            "plane" "(-796.00000000 864.00012355 707.00000000) (-796.00000000 -9.00005947 707.00000000) (-796.00000000 -9.00005947 1.00000000)"
-            "material" "tooltextures/reflection_probe"
-            "uaxis" "[0.00000000 -1.00000000 0.00000000 26.0000000000000000] 1"
-            "vaxis" "[0.00000000 0.00000000 -1.00000000 0.0000000000000000] 1"
-            "rotation" "0"
-            vertex
-            {
-                "count" "4"
-                "vertex0" "-796.00000000 864.00012355 707.00000000"
-                "vertex1" "-796.00000000 -9.00005947 707.00000000"
-                "vertex2" "-796.00000000 -9.00005947 1.00000000"
-                "vertex3" "-796.00000000 864.00012355 1.00000000"
-                "vertexuv0" "[-26.18750386 -22.09375000 0.00000000 0] 0"
-                "vertexuv1" "[1.09375186 -22.09375000 0.00000000 0] 0"
-                "vertexuv2" "[1.09375186 -0.03125000 0.00000000 0] 0"
-                "vertexuv3" "[-26.18750386 -0.03125000 0.00000000 0] 0"
-            }
-        }
-        side
-        {
-            "id" "2922"
-            "plane" "(788.00000000 -9.00005947 707.00000000) (788.00000000 864.00012355 707.00000000) (788.00000000 864.00012355 1.00000000)"
-            "material" "tooltextures/reflection_probe"
-            "uaxis" "[0.00000000 1.00000000 0.00000000 6.0000000000000000] 1"
-            "vaxis" "[0.00000000 0.00000000 -1.00000000 0.0000000000000000] 1"
-            "rotation" "0"
-            vertex
-            {
-                "count" "4"
-                "vertex0" "788.00000000 -9.00005947 707.00000000"
-                "vertex1" "788.00000000 864.00012355 707.00000000"
-                "vertex2" "788.00000000 864.00012355 1.00000000"
-                "vertex3" "788.00000000 -9.00005947 1.00000000"
-                "vertexuv0" "[-0.09375186 -22.09375000 0.00000000 0] 0"
-                "vertexuv1" "[27.18750386 -22.09375000 0.00000000 0] 0"
-                "vertexuv2" "[27.18750386 -0.03125000 0.00000000 0] 0"
-                "vertexuv3" "[-0.09375186 -0.03125000 0.00000000 0] 0"
-            }
-        }
-        side
-        {
-            "id" "2923"
-            "plane" "(-796.00000000 864.00012355 707.00000000) (788.00000000 864.00012355 707.00000000) (788.00000000 -9.00005947 707.00000000)"
-            "material" "tooltextures/reflection_probe"
-            "uaxis" "[1.00000000 0.00000000 0.00000000 12.0000000000000000] 1"
-            "vaxis" "[0.00000000 -1.00000000 0.00000000 26.0000000000000000] 1"
-            "rotation" "0"
-            vertex
-            {
-                "count" "4"
-                "vertex0" "-796.00000000 864.00012355 707.00000000"
-                "vertex1" "788.00000000 864.00012355 707.00000000"
-                "vertex2" "788.00000000 -9.00005947 707.00000000"
-                "vertex3" "-796.00000000 -9.00005947 707.00000000"
-                "vertexuv0" "[-24.50000000 -26.18750386 0.00000000 0] 0"
-                "vertexuv1" "[25.00000000 -26.18750386 0.00000000 0] 0"
-                "vertexuv2" "[25.00000000 1.09375186 0.00000000 0] 0"
-                "vertexuv3" "[-24.50000000 1.09375186 0.00000000 0] 0"
-            }
-        }
-        side
-        {
-            "id" "2924"
-            "plane" "(-796.00000000 -9.00005947 1.00000000) (788.00000000 -9.00005947 1.00000000) (788.00000000 864.00012355 1.00000000)"
-            "material" "tooltextures/reflection_probe"
-            "uaxis" "[-1.00000000 0.00000000 0.00000000 -12.0000000000000000] 1"
-            "vaxis" "[0.00000000 -1.00000000 0.00000000 26.0000000000000000] 1"
-            "rotation" "0"
-            vertex
-            {
-                "count" "4"
-                "vertex0" "-796.00000000 -9.00005947 1.00000000"
-                "vertex1" "788.00000000 -9.00005947 1.00000000"
-                "vertex2" "788.00000000 864.00012355 1.00000000"
-                "vertex3" "-796.00000000 864.00012355 1.00000000"
-                "vertexuv0" "[24.50000000 1.09375186 0.00000000 0] 0"
-                "vertexuv1" "[-25.00000000 1.09375186 0.00000000 0] 0"
-                "vertexuv2" "[-25.00000000 -26.18750386 0.00000000 0] 0"
-                "vertexuv3" "[24.50000000 -26.18750386 0.00000000 0] 0"
-            }
-        }
-        editor
-        {
-            "color" "0 220 161"
-            "visgroupid" "7"
-            "visgroupshown" "1"
-            "visgroupautoshown" "1"
-            "parentid" "1"
-        }
-    }
-    solid
-    {
         "id" "523"
         side
         {
@@ -59462,37 +59324,16 @@ entity
 }
 entity
 {
-    "id" "494"
-    "classname" "spotlight"
-    "color" "255 50 50"
-    "intensity" "0.7"
-    "position" "192 699 -434"
-    "range" "700"
-    "fov" "140"
-    "angles" "450 90 270"
-    "spawnflags" "0"
-    "origin" "192.00000000 -434.00000000 699.00000000"
-    editor
-    {
-        "color" "255 0 255"
-        "visgroupid" "2"
-        "visgroupshown" "1"
-        "visgroupautoshown" "1"
-        "parentid" "1"
-    }
-}
-entity
-{
     "id" "495"
-    "classname" "spotlight"
+    "classname" "light"
     "color" "255 50 50"
-    "intensity" "0.7"
-    "position" "-192 699 -434"
+    "intensity" "0.4"
+    "position" "-189 557 -434"
     "range" "700"
-    "fov" "140"
     "angles" "450 90 270"
+    "castshadows" "No"
     "spawnflags" "0"
-    "origin" "-192.00000000 -434.00000000 699.00000000"
+    "origin" "-189.00000000 -434.00000000 557.00000000"
     editor
     {
         "color" "255 0 255"
@@ -59573,27 +59414,6 @@ entity
 }
 entity
 {
-    "id" "499"
-    "classname" "spotlight"
-    "color" "255 50 50"
-    "intensity" "0.7"
-    "position" "-191.99897 699 429.16354"
-    "range" "700"
-    "fov" "140"
-    "angles" "450 90 270"
-    "spawnflags" "0"
-    "origin" "-191.99897000 429.16354000 699.00000000"
-    editor
-    {
-        "color" "255 0 255"
-        "visgroupid" "2"
-        "visgroupshown" "1"
-        "visgroupautoshown" "1"
-        "parentid" "1"
-    }
-}
-entity
-{
     "id" "500"
     "classname" "mesh"
     "position" "192 703.99993 429"
@@ -59610,27 +59430,6 @@ entity
     {
         "color" "255 0 255"
         "visgroupid" "4"
-        "visgroupshown" "1"
-        "visgroupautoshown" "1"
-        "parentid" "1"
-    }
-}
-entity
-{
-    "id" "501"
-    "classname" "spotlight"
-    "color" "255 50 50"
-    "intensity" "0.7"
-    "position" "192.00088 699 429.16352"
-    "range" "700"
-    "fov" "140"
-    "angles" "450 90 270"
-    "spawnflags" "0"
-    "origin" "192.00088000 429.16352000 699.00000000"
-    editor
-    {
-        "color" "255 0 255"
-        "visgroupid" "2"
         "visgroupshown" "1"
         "visgroupautoshown" "1"
         "parentid" "1"
@@ -59661,27 +59460,6 @@ entity
 }
 entity
 {
-    "id" "503"
-    "classname" "spotlight"
-    "color" "255 50 50"
-    "intensity" "0.5"
-    "position" "1016 330.9999 528"
-    "range" "500"
-    "fov" "140"
-    "angles" "450 90 270"
-    "spawnflags" "0"
-    "origin" "1016.00000000 528.00000000 330.99990000"
-    editor
-    {
-        "color" "255 0 255"
-        "visgroupid" "2"
-        "visgroupshown" "1"
-        "visgroupautoshown" "1"
-        "parentid" "1"
-    }
-}
-entity
-{
     "id" "504"
     "classname" "mesh"
     "position" "1016 336.00003 144"
@@ -59698,48 +59476,6 @@ entity
     {
         "color" "255 0 255"
         "visgroupid" "4"
-        "visgroupshown" "1"
-        "visgroupautoshown" "1"
-        "parentid" "1"
-    }
-}
-entity
-{
-    "id" "505"
-    "classname" "spotlight"
-    "color" "255 50 50"
-    "intensity" "0.5"
-    "position" "1016 331 144"
-    "range" "500"
-    "fov" "140"
-    "angles" "450 90 270"
-    "spawnflags" "0"
-    "origin" "1016.00000000 144.00000000 331.00000000"
-    editor
-    {
-        "color" "255 0 255"
-        "visgroupid" "2"
-        "visgroupshown" "1"
-        "visgroupautoshown" "1"
-        "parentid" "1"
-    }
-}
-entity
-{
-    "id" "506"
-    "classname" "spotlight"
-    "color" "255 50 50"
-    "intensity" "0.5"
-    "position" "1016 330.9999 -144"
-    "range" "500"
-    "fov" "140"
-    "angles" "450 90 270"
-    "spawnflags" "0"
-    "origin" "1016.00000000 -144.00000000 330.99990000"
-    editor
-    {
-        "color" "255 0 255"
-        "visgroupid" "2"
         "visgroupshown" "1"
         "visgroupautoshown" "1"
         "parentid" "1"
@@ -59786,27 +59522,6 @@ entity
     {
         "color" "255 0 255"
         "visgroupid" "4"
-        "visgroupshown" "1"
-        "visgroupautoshown" "1"
-        "parentid" "1"
-    }
-}
-entity
-{
-    "id" "509"
-    "classname" "spotlight"
-    "color" "255 50 50"
-    "intensity" "0.5"
-    "position" "1016 331 -528"
-    "range" "500"
-    "fov" "140"
-    "angles" "450 90 270"
-    "spawnflags" "0"
-    "origin" "1016.00000000 -528.00000000 331.00000000"
-    editor
-    {
-        "color" "255 0 255"
-        "visgroupid" "2"
         "visgroupshown" "1"
         "visgroupautoshown" "1"
         "parentid" "1"
@@ -59904,13 +59619,118 @@ entity
         "parentid" "1"
     }
 }
+entity
+{
+    "id" "524"
+    "classname" "light"
+    "color" "255 50 50"
+    "intensity" "0.4"
+    "position" "204 557 -434"
+    "range" "700"
+    "angles" "450 90 270"
+    "castshadows" "No"
+    "spawnflags" "0"
+    "origin" "204.00000000 -434.00000000 557.00000000"
+    editor
+    {
+        "color" "255 0 255"
+        "visgroupid" "2"
+        "visgroupshown" "1"
+        "visgroupautoshown" "1"
+        "parentid" "1"
+    }
+}
+entity
+{
+    "id" "525"
+    "classname" "light"
+    "color" "255 50 50"
+    "intensity" "0.4"
+    "position" "-200 557 430"
+    "range" "700"
+    "angles" "450 90 270"
+    "castshadows" "No"
+    "spawnflags" "0"
+    "origin" "-200.00000000 430.00000000 557.00000000"
+    editor
+    {
+        "color" "255 0 255"
+        "visgroupid" "2"
+        "visgroupshown" "1"
+        "visgroupautoshown" "1"
+        "parentid" "1"
+    }
+}
+entity
+{
+    "id" "526"
+    "classname" "light"
+    "color" "255 50 50"
+    "intensity" "0.4"
+    "position" "193 557 430"
+    "range" "700"
+    "angles" "450 90 270"
+    "castshadows" "No"
+    "spawnflags" "0"
+    "origin" "193.00000000 430.00000000 557.00000000"
+    editor
+    {
+        "color" "255 0 255"
+        "visgroupid" "2"
+        "visgroupshown" "1"
+        "visgroupautoshown" "1"
+        "parentid" "1"
+    }
+}
+entity
+{
+    "id" "527"
+    "classname" "light"
+    "color" "255 50 50"
+    "intensity" "0.35"
+    "position" "1024 211 -337"
+    "range" "600"
+    "angles" "450 90 270"
+    "castshadows" "Yes"
+    "spawnflags" "0"
+    "origin" "1024.00000000 -337.00000000 211.00000000"
+    editor
+    {
+        "color" "255 0 255"
+        "visgroupid" "2"
+        "visgroupshown" "1"
+        "visgroupautoshown" "1"
+        "parentid" "1"
+    }
+}
+entity
+{
+    "id" "530"
+    "classname" "light"
+    "color" "255 50 50"
+    "intensity" "0.35"
+    "position" "1020 211 346"
+    "range" "600"
+    "angles" "450 90 270"
+    "castshadows" "Yes"
+    "spawnflags" "0"
+    "origin" "1020.00000000 346.00000000 211.00000000"
+    editor
+    {
+        "color" "255 0 255"
+        "visgroupid" "2"
+        "visgroupshown" "1"
+        "visgroupautoshown" "1"
+        "parentid" "1"
+    }
+}
 cameras
 {
     "activecamera" "0"
     camera
     {
-        "position" "[324.52350000 -489.61320000 323.81380000]"
-        "look" "[252.10660000 -483.13560000 386.50400000]"
+        "position" "[823.03360000 386.91130000 234.06550000]"
+        "look" "[789.56400000 297.49470000 224.03100000]"
     }
 }
 cordon

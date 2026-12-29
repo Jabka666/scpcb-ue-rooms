@@ -11083,7 +11083,7 @@ entity
     "hassprite" "No"
     "intensity" "0.35"
     "position" "91 35 690"
-    "range" "500"
+    "range" "700"
     "scattering" "1.0"
     "castshadows" "No"
     "length" "0.25"
@@ -11410,16 +11410,16 @@ entity
 entity
 {
     "id" "232"
-    "classname" "spotlight"
+    "classname" "light"
     "color" "255 255 255"
-    "intensity" "0.6"
-    "position" "0 379 -768"
+    "intensity" "0.4"
+    "position" "4 334 -768"
     "range" "600"
-    "fov" "140"
     "angles" "450 90 270"
     "scattering" "1.0"
+    "castshadows" "Yes"
     "spawnflags" "0"
-    "origin" "0.00000000 -768.00000000 379.00000000"
+    "origin" "4.00000000 -768.00000000 334.00000000"
     editor
     {
         "color" "255 0 255"
@@ -11840,7 +11840,7 @@ entity
     "hassprite" "No"
     "intensity" "0.35"
     "position" "-239 35 690"
-    "range" "500"
+    "range" "700"
     "scattering" "1.0"
     "castshadows" "Yes"
     "length" "0.25"
@@ -11864,7 +11864,7 @@ entity
     "hassprite" "No"
     "intensity" "0.35"
     "position" "-569 35 690"
-    "range" "500"
+    "range" "700"
     "scattering" "1.0"
     "castshadows" "No"
     "length" "0.25"
@@ -11880,13 +11880,36 @@ entity
         "parentid" "1"
     }
 }
+entity
+{
+    "id" "321"
+    "classname" "light"
+    "color" "255 255 255"
+    "intensity" "0.1"
+    "position" "-241 245 86"
+    "range" "800"
+    "angles" "450 90 270"
+    "scattering" "1.0"
+    "castshadows" "No"
+    "specular" "0"
+    "spawnflags" "0"
+    "origin" "-241.00000000 86.00000000 245.00000000"
+    editor
+    {
+        "color" "255 0 255"
+        "visgroupid" "2"
+        "visgroupshown" "1"
+        "visgroupautoshown" "1"
+        "parentid" "1"
+    }
+}
 cameras
 {
     "activecamera" "0"
     camera
     {
-        "position" "[-356.73280000 326.25910000 224.70570000]"
-        "look" "[-362.58630000 416.26180000 191.82300000]"
+        "position" "[193.21110000 -774.28370000 257.64390000]"
+        "look" "[103.75990000 -739.81870000 262.80900000]"
     }
 }
 cordon

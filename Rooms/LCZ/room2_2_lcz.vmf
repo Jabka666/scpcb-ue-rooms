@@ -58290,37 +58290,15 @@ world
 }
 entity
 {
-    "id" "307"
-    "classname" "spotlight"
-    "color" "255 255 255"
-    "intensity" "0.8"
-    "position" "0 699 -384"
-    "range" "800"
-    "fov" "140"
-    "angles" "450 90 270"
-    "spawnflags" "0"
-    "origin" "0.00000000 -384.00000000 699.00000000"
-    editor
-    {
-        "color" "255 0 255"
-        "visgroupid" "2"
-        "visgroupshown" "1"
-        "visgroupautoshown" "1"
-        "parentid" "1"
-    }
-}
-entity
-{
     "id" "312"
-    "classname" "spotlight"
+    "classname" "light"
     "color" "255 255 255"
-    "intensity" "0.8"
-    "position" "0 699 384"
-    "range" "800"
-    "fov" "140"
+    "intensity" "0.4"
+    "position" "0 529 384"
+    "range" "900"
     "angles" "450 90 270"
     "spawnflags" "0"
-    "origin" "0.00000000 384.00000000 699.00000000"
+    "origin" "0.00000000 384.00000000 529.00000000"
     editor
     {
         "color" "255 0 255"
@@ -58460,27 +58438,6 @@ entity
     {
         "color" "255 0 255"
         "visgroupid" "3"
-        "visgroupshown" "1"
-        "visgroupautoshown" "1"
-        "parentid" "1"
-    }
-}
-entity
-{
-    "id" "390"
-    "classname" "spotlight"
-    "color" "255 255 255"
-    "intensity" "0.5"
-    "position" "440 345 0"
-    "range" "500"
-    "fov" "140"
-    "angles" "450 90 270"
-    "spawnflags" "0"
-    "origin" "440.00000000 0.00000000 345.00000000"
-    editor
-    {
-        "color" "255 0 255"
-        "visgroupid" "2"
         "visgroupshown" "1"
         "visgroupautoshown" "1"
         "parentid" "1"
@@ -58653,69 +58610,6 @@ entity
 }
 entity
 {
-    "id" "988"
-    "classname" "spotlight"
-    "color" "255 255 255"
-    "intensity" "0.5"
-    "position" "832 379 -704"
-    "range" "500"
-    "fov" "140"
-    "angles" "450 90 270"
-    "spawnflags" "0"
-    "origin" "832.00000000 -704.00000000 379.00000000"
-    editor
-    {
-        "color" "255 0 255"
-        "visgroupid" "2"
-        "visgroupshown" "1"
-        "visgroupautoshown" "1"
-        "parentid" "1"
-    }
-}
-entity
-{
-    "id" "989"
-    "classname" "spotlight"
-    "color" "255 255 255"
-    "intensity" "0.5"
-    "position" "824 379 -192"
-    "range" "500"
-    "fov" "140"
-    "angles" "450 90 270"
-    "spawnflags" "0"
-    "origin" "824.00000000 -192.00000000 379.00000000"
-    editor
-    {
-        "color" "255 0 255"
-        "visgroupid" "2"
-        "visgroupshown" "1"
-        "visgroupautoshown" "1"
-        "parentid" "1"
-    }
-}
-entity
-{
-    "id" "990"
-    "classname" "spotlight"
-    "color" "255 255 255"
-    "intensity" "0.5"
-    "position" "824 379 192"
-    "range" "500"
-    "fov" "140"
-    "angles" "450 90 270"
-    "spawnflags" "0"
-    "origin" "824.00000000 192.00000000 379.00000000"
-    editor
-    {
-        "color" "255 0 255"
-        "visgroupid" "2"
-        "visgroupshown" "1"
-        "visgroupautoshown" "1"
-        "parentid" "1"
-    }
-}
-entity
-{
     "id" "991"
     "classname" "mesh"
     "angles" "360 90 360"
@@ -58799,27 +58693,6 @@ entity
     {
         "color" "255 0 255"
         "visgroupid" "3"
-        "visgroupshown" "1"
-        "visgroupautoshown" "1"
-        "parentid" "1"
-    }
-}
-entity
-{
-    "id" "996"
-    "classname" "spotlight"
-    "color" "255 255 255"
-    "intensity" "0.5"
-    "position" "824 379 704"
-    "range" "500"
-    "fov" "140"
-    "angles" "450 90 270"
-    "spawnflags" "0"
-    "origin" "824.00000000 704.00000000 379.00000000"
-    editor
-    {
-        "color" "255 0 255"
-        "visgroupid" "2"
         "visgroupshown" "1"
         "visgroupautoshown" "1"
         "parentid" "1"
@@ -59183,6 +59056,7 @@ entity
     "hasCollision" "No"
     "meshFX" "0"
     "textureOverwrite" ""
+    "color" "0 0 0"
     "spawnflags" "0"
     "origin" "824.00000000 704.00000000 384.00000000"
     editor
@@ -59260,13 +59134,96 @@ entity
         "parentid" "1"
     }
 }
+entity
+{
+    "id" "1089"
+    "classname" "light"
+    "color" "255 255 255"
+    "intensity" "0.4"
+    "position" "0 529 -393"
+    "range" "900"
+    "angles" "450 90 270"
+    "spawnflags" "0"
+    "origin" "0.00000000 -393.00000000 529.00000000"
+    editor
+    {
+        "color" "255 0 255"
+        "visgroupid" "2"
+        "visgroupshown" "1"
+        "visgroupautoshown" "1"
+        "parentid" "1"
+    }
+}
+entity
+{
+    "id" "1090"
+    "classname" "light"
+    "color" "255 255 255"
+    "intensity" "0.4"
+    "position" "442 310 -3"
+    "range" "500"
+    "angles" "450 90 270"
+    "castshadows" "No"
+    "spawnflags" "0"
+    "origin" "442.00000000 -3.00000000 310.00000000"
+    editor
+    {
+        "color" "255 0 255"
+        "visgroupid" "2"
+        "visgroupshown" "1"
+        "visgroupautoshown" "1"
+        "parentid" "1"
+    }
+}
+entity
+{
+    "id" "1092"
+    "classname" "light"
+    "color" "255 255 255"
+    "intensity" "0.4"
+    "position" "831 301 -3"
+    "range" "600"
+    "angles" "450 90 270"
+    "castshadows" "No"
+    "spawnflags" "0"
+    "origin" "831.00000000 -3.00000000 301.00000000"
+    editor
+    {
+        "color" "255 0 255"
+        "visgroupid" "2"
+        "visgroupshown" "1"
+        "visgroupautoshown" "1"
+        "parentid" "1"
+    }
+}
+entity
+{
+    "id" "1093"
+    "classname" "light"
+    "color" "255 255 255"
+    "intensity" "0.4"
+    "position" "821 320 -704"
+    "range" "600"
+    "angles" "450 90 270"
+    "castshadows" "No"
+    "spawnflags" "0"
+    "origin" "821.00000000 -704.00000000 320.00000000"
+    editor
+    {
+        "color" "255 0 255"
+        "visgroupid" "2"
+        "visgroupshown" "1"
+        "visgroupautoshown" "1"
+        "parentid" "1"
+    }
+}
 cameras
 {
     "activecamera" "0"
     camera
     {
-        "position" "[573.20440000 -40.64854000 249.68580000]"
-        "look" "[486.71400000 0.88852690 252.99800000]"
+        "position" "[55.01658000 -413.75960000 292.37840000]"
+        "look" "[76.99544000 -320.30820000 293.18120000]"
     }
 }
 cordon

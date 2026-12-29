@@ -67742,36 +67742,14 @@ entity
 entity
 {
     "id" "414"
-    "classname" "spotlight"
+    "classname" "light"
     "color" "255 200 200"
-    "intensity" "0.7"
-    "position" "0 443 768"
+    "intensity" "0.4"
+    "position" "1 407 768"
     "range" "700"
-    "fov" "140"
     "angles" "450 90 270"
     "spawnflags" "0"
-    "origin" "0.00000000 768.00000000 443.00000000"
-    editor
-    {
-        "color" "255 0 255"
-        "visgroupid" "2"
-        "visgroupshown" "1"
-        "visgroupautoshown" "1"
-        "parentid" "1"
-    }
-}
-entity
-{
-    "id" "418"
-    "classname" "spotlight"
-    "color" "255 200 200"
-    "intensity" "0.7"
-    "position" "0 443 -1"
-    "range" "700"
-    "fov" "140"
-    "angles" "450 90 270"
-    "spawnflags" "0"
-    "origin" "0.00000000 -1.00000000 443.00000000"
+    "origin" "1.00000000 768.00000000 407.00000000"
     editor
     {
         "color" "255 0 255"
@@ -67845,27 +67823,6 @@ entity
     {
         "color" "255 0 255"
         "visgroupid" "3"
-        "visgroupshown" "1"
-        "visgroupautoshown" "1"
-        "parentid" "1"
-    }
-}
-entity
-{
-    "id" "429"
-    "classname" "spotlight"
-    "color" "255 200 200"
-    "intensity" "0.7"
-    "position" "0 443 -768"
-    "range" "700"
-    "fov" "140"
-    "angles" "450 90 270"
-    "spawnflags" "0"
-    "origin" "0.00000000 -768.00000000 443.00000000"
-    editor
-    {
-        "color" "255 0 255"
-        "visgroupid" "2"
         "visgroupshown" "1"
         "visgroupautoshown" "1"
         "parentid" "1"
@@ -68222,27 +68179,6 @@ entity
 }
 entity
 {
-    "id" "519"
-    "classname" "spotlight"
-    "color" "255 200 200"
-    "intensity" "0.8"
-    "position" "512 443.74279 553"
-    "range" "800"
-    "fov" "140"
-    "angles" "450 0 270"
-    "spawnflags" "0"
-    "origin" "512.00000000 553.00000000 443.74279000"
-    editor
-    {
-        "color" "255 0 255"
-        "visgroupid" "2"
-        "visgroupshown" "1"
-        "visgroupautoshown" "1"
-        "parentid" "1"
-    }
-}
-entity
-{
     "id" "520"
     "classname" "mesh"
     "position" "512.00041 448.74279 553"
@@ -68267,15 +68203,15 @@ entity
 entity
 {
     "id" "521"
-    "classname" "spotlight"
+    "classname" "light"
     "color" "255 200 200"
-    "intensity" "0.8"
-    "position" "512 443.74279 -112"
-    "range" "800"
-    "fov" "140"
+    "intensity" "0.4"
+    "position" "512 313.99999 -112"
+    "range" "600"
     "angles" "450 0 270"
+    "castshadows" "No"
     "spawnflags" "0"
-    "origin" "512.00000000 -112.00000000 443.74279000"
+    "origin" "512.00000000 -112.00000000 313.99999000"
     editor
     {
         "color" "255 0 255"
@@ -68455,13 +68391,76 @@ entity
         "parentid" "1"
     }
 }
+entity
+{
+    "id" "646"
+    "classname" "light"
+    "color" "255 200 200"
+    "intensity" "0.4"
+    "position" "-3 407 -7"
+    "range" "700"
+    "angles" "450 90 270"
+    "castshadows" "No"
+    "spawnflags" "0"
+    "origin" "-3.00000000 -7.00000000 407.00000000"
+    editor
+    {
+        "color" "255 0 255"
+        "visgroupid" "2"
+        "visgroupshown" "1"
+        "visgroupautoshown" "1"
+        "parentid" "1"
+    }
+}
+entity
+{
+    "id" "647"
+    "classname" "light"
+    "color" "255 200 200"
+    "intensity" "0.4"
+    "position" "-3 407 -766"
+    "range" "700"
+    "angles" "450 90 270"
+    "castshadows" "Yes"
+    "spawnflags" "0"
+    "origin" "-3.00000000 -766.00000000 407.00000000"
+    editor
+    {
+        "color" "255 0 255"
+        "visgroupid" "2"
+        "visgroupshown" "1"
+        "visgroupautoshown" "1"
+        "parentid" "1"
+    }
+}
+entity
+{
+    "id" "648"
+    "classname" "light"
+    "color" "255 200 200"
+    "intensity" "0.4"
+    "position" "516 313.99999 552"
+    "range" "700"
+    "angles" "450 0 270"
+    "castshadows" "No"
+    "spawnflags" "0"
+    "origin" "516.00000000 552.00000000 313.99999000"
+    editor
+    {
+        "color" "255 0 255"
+        "visgroupid" "2"
+        "visgroupshown" "1"
+        "visgroupautoshown" "1"
+        "parentid" "1"
+    }
+}
 cameras
 {
     "activecamera" "0"
     camera
     {
-        "position" "[412.30940000 61.59631000 303.97010000]"
-        "look" "[448.71970000 -125.67590000 325.59130000]"
+        "position" "[-92.02248000 164.62330000 290.99030000]"
+        "look" "[61.06174000 48.75473000 289.05080000]"
     }
 }
 cordon
